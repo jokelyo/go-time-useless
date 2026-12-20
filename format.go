@@ -11,10 +11,10 @@ type unitName struct {
 }
 
 // names holds one canonical name per unit value. Aliases share a value, so
-// Scaramucci prints as Mooch and Zacharia prints as Zach.
+// Scaramucci prints as Mooch.
 var names = map[time.Duration]unitName{
 	Mooch:        {"Mooch", "Mooches"},
-	Zach:         {"Zach", "Zachs"},
+	Zacharia:     {"Zacharia", "Zacharias"},
 	Shake:        {"Shake", "Shakes"},
 	Jiffy:        {"Jiffy", "Jiffies"},
 	Nanocentury:  {"Nanocentury", "Nanocenturies"},
@@ -27,7 +27,7 @@ var names = map[time.Duration]unitName{
 }
 
 // Format renders d as a count of unit, rounded to two decimal places, followed
-// by the unit's name, for example "2.73 Mooches" or "1 Zach". If unit is not
+// by the unit's name, for example "2.73 Mooches" or "1 Zacharia". If unit is not
 // one of this package's units, Format returns d.String().
 func Format(d, unit time.Duration) string {
 	n, ok := names[unit]

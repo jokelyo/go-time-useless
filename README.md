@@ -26,10 +26,10 @@ Every unit is a `time.Duration`, so it works anywhere the standard library expec
 
 ```go
 time.Sleep(utime.Mooch)                     // sleep for one Scaramucci
-deadline := time.Now().Add(2 * utime.Zach)  // two Zacharias from now
+deadline := time.Now().Add(2 * utime.Zacharia) // two Zacharias from now
 ctx, cancel := context.WithTimeout(ctx, utime.Microcentury)
 
-utime.In(utime.Mooch, utime.Zach)           // 2.2
+utime.In(utime.Mooch, utime.Zacharia)       // 2.2
 utime.Format(30*24*time.Hour, utime.Mooch)  // "2.73 Mooches"
 utime.AddFriedman(time.Now())               // six calendar months from now, as always
 ```
@@ -39,7 +39,7 @@ utime.AddFriedman(time.Now())               // six calendar months from now, as 
 | Constant | Exact value | What it is |
 | --- | --- | --- |
 | `Scaramucci`, `Mooch` | 11 days (950,400 s) | Anthony Scaramucci's tenure as White House Communications Director |
-| `Zacharia`, `Zach` | 5 days (432,000 s) | Katie Zacharia's tenure as White House Press Secretary |
+| `Zacharia` | 5 days (432,000 s) | Katie Zacharia's tenure as White House Press Secretary |
 | `Shake` | 10 ns | Nuclear physics |
 | `Jiffy` | 10 ms | One tick of a classic 100 Hz system timer |
 | `Nanocentury` | 3.15576 s | One billionth of a Julian century, within 0.5% of π seconds |
@@ -49,8 +49,6 @@ utime.AddFriedman(time.Now())               // six calendar months from now, as 
 | `Mingo` | 10 days | Potrzebie system month |
 | `Cowznofski` | 100 days | Potrzebie system year |
 | `Friedman` | 182.62125 days (15,778,476 s) | Six months: half a mean Gregorian year. Always in the future; see `AddFriedman` |
-
-The New York second, the ohnosecond and the tatum have no numeric value, so they live only in the package docs.
 
 ## Official unit values
 

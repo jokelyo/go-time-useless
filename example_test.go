@@ -8,7 +8,7 @@ import (
 )
 
 func ExampleIn() {
-	fmt.Println(utime.In(utime.Mooch, utime.Zach))
+	fmt.Println(utime.In(utime.Mooch, utime.Zacharia))
 	// Output: 2.2
 }
 
@@ -28,7 +28,7 @@ func ExampleAddFriedman() {
 }
 
 func Example() {
-	deadline := time.Date(2026, time.October, 12, 0, 0, 0, 0, time.UTC).Add(utime.Zach)
+	deadline := time.Date(2026, time.October, 12, 0, 0, 0, 0, time.UTC).Add(utime.Zacharia)
 	fmt.Println(deadline.Format(time.DateOnly))
 	fmt.Println(utime.Mooch)
 	// Output:

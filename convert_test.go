@@ -16,7 +16,7 @@ func TestIn(t *testing.T) {
 		{-Mooch, Mooch, -1},
 		{30 * day, Mooch, 30.0 / 11},
 		{time.Hour, Microcentury, 3600 / 3155.76},
-		{Fortnight, Zach, 2.8},
+		{Fortnight, Zacharia, 2.8},
 		{time.Duration(math.MaxInt64), Shake, float64(math.MaxInt64) / 10},
 	}
 	for _, tt := range tests {

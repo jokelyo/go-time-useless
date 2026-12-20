@@ -12,8 +12,8 @@ func TestFormat(t *testing.T) {
 	}{
 		{30 * day, Mooch, "2.73 Mooches"},
 		{Mooch, Scaramucci, "1 Mooch"},
-		{Zach, Zacharia, "1 Zach"},
-		{Mooch, Zach, "2.2 Zachs"},
+		{Zacharia, Zacharia, "1 Zacharia"},
+		{Mooch, Zacharia, "2.2 Zacharias"},
 		{0, Fortnight, "0 Fortnights"},
 		{-Mooch, Mooch, "-1 Mooch"},
 		{-time.Nanosecond, Mooch, "0 Mooches"},
@@ -32,7 +32,7 @@ func TestFormat(t *testing.T) {
 
 func TestEveryUnitHasAName(t *testing.T) {
 	for _, u := range []time.Duration{
-		Scaramucci, Mooch, Zacharia, Zach, Shake, Jiffy, Nanocentury,
+		Scaramucci, Mooch, Zacharia, Shake, Jiffy, Nanocentury,
 		Microcentury, Fortnight, Clarke, Mingo, Cowznofski, Friedman,
 	} {
 		if _, ok := names[u]; !ok {

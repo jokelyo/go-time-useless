@@ -15,7 +15,6 @@ func TestUnitSeconds(t *testing.T) {
 		{"Scaramucci", Scaramucci, 950400 * time.Second},
 		{"Mooch", Mooch, 950400 * time.Second},
 		{"Zacharia", Zacharia, 432000 * time.Second},
-		{"Zach", Zach, 432000 * time.Second},
 		{"Shake", Shake, 10 * time.Nanosecond},
 		{"Jiffy", Jiffy, 10 * time.Millisecond},
 		{"Nanocentury", Nanocentury, 3155760000 * time.Nanosecond},
@@ -73,8 +72,8 @@ func TestFriedmanIsHalfGregorianYear(t *testing.T) {
 	}
 }
 
-func TestMoochInZachs(t *testing.T) {
-	if got := In(Mooch, Zach); got != 2.2 {
-		t.Errorf("In(Mooch, Zach) = %v, want 2.2", got)
+func TestMoochInZacharias(t *testing.T) {
+	if got := In(Mooch, Zacharia); got != 2.2 {
+		t.Errorf("In(Mooch, Zacharia) = %v, want 2.2", got)
 	}
 }
