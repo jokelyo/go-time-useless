@@ -69,4 +69,4 @@ Sources:
 
 ## License
 
-[MIT No Attribution](LICENSE). Do whatever you like with it.
+[MIT](LICENSE).
