@@ -2,7 +2,7 @@
 
 [![Go Reference](https://pkg.go.dev/badge/github.com/jokelyo/go-time-useless.svg)](https://pkg.go.dev/github.com/jokelyo/go-time-useless)
 
-Humorous units of time for Go, as plain `time.Duration` constants. Headlined by the Scaramucci (the Mooch) and the Zacharia.
+Humorous units of time for Go, as plain `time.Duration` constants.
 
 ## Installation
 
